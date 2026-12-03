@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kviz: Pečenje Rakije</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Slika sa leve strane (kada promašiš) -->
+    <img id="left-image" class="side-img left-side hidden" src="" alt="Stefan krade">
+
+    <!-- Glavni deo u sredini -->
+    <div class="container">
+        <h1>🔥 Pečenje Rakije - Kviz 🔥</h1>
+
+        <!-- Progress bar od 0 do 100% -->
+        <div class="progress-wrapper">
+            <div class="progress-info">
+                <span>Napredak pečenja:</span>
+                <span id="progress-text">0% (0 / 50 L)</span>
+            </div>
+            <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="progress-fill"></div>
+            </div>
+        </div>
+
+        <!-- Deo za kviz -->
+        <div id="quiz-box">
+            <p class="question-counter" id="question-counter">Pitanje 1 od 5</p>
+            <h2 id="question-text">1. Gde je najjača prodavnica?</h2>
+            
+            <input type="text" id="answer-input" placeholder="Upiši naziv sela..." autocomplete="off">
+            <button id="submit-btn">Potvrdi odgovor</button>
+            
+            <p id="feedback-msg"></p>
+        </div>
+
+        <!-- Završni ekran (Prodavnica + poruka) -->
+        <div id="result-box" class="hidden">
+            <img id="store-image" class="store-anim" src="" alt="Prodavnica">
+            <h2 class="victory-title">CASTIM VAS PRED PRODAVNICU! 🍻</h2>
+            <p id="final-summary"></p>
+            <button id="restart-btn">Peci ponovo</button>
+        </div>
+    </div>
+
+    <!-- Slika sa desne strane (kada pogodiš i na kraju) -->
+    <img id="right-image" class="side-img right-side hidden" src="" alt="Mateja peče">
+
+    <script src="script.js"></script>
+</body>
+</html>
